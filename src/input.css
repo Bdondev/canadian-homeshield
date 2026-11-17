@@ -14,6 +14,58 @@
   --font-display: "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
 }
 
+.legal-content > * + * {
+	margin-top: 1.25rem;
+}
+
+.legal-content h2 {
+	margin-top: 2.5rem;
+	font-family: var(--font-display);
+	font-size: clamp(1.5rem, 3vw, 2.25rem);
+	font-weight: 700;
+	line-height: 1;
+	letter-spacing: -0.04em;
+	color: var(--color-hs-navy);
+}
+
+.legal-content h3 {
+	margin-top: 1.75rem;
+	font-size: 1.125rem;
+	font-weight: 700;
+	line-height: 1.25;
+	color: var(--color-hs-navy);
+}
+
+.legal-content ul,
+.legal-content ol {
+	padding-left: 1.5rem;
+}
+
+.legal-content ul {
+	list-style: disc;
+}
+
+.legal-content ol {
+	list-style: decimal;
+}
+
+.legal-content a {
+	color: var(--color-hs-navy);
+	font-weight: 700;
+	text-decoration: underline;
+	text-underline-offset: 0.15em;
+}
+
+.legal-content strong {
+	color: var(--color-hs-navy);
+}
+
+.legal-content blockquote {
+	border-left: 3px solid var(--color-hs-yellow);
+	padding-left: 1rem;
+	color: var(--color-hs-navy);
+}
+
 @media (max-width: 1023px) {
   .mobile-menu-summary {
     display: grid;
