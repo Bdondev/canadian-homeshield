@@ -10,9 +10,9 @@ $footer_description = canadian_homeshield_field( 'footer_description', get_blogi
 $footer_email       = canadian_homeshield_field( 'footer_email', get_option( 'admin_email' ), $footer_page_id );
 $footer_phone       = canadian_homeshield_field( 'header_phone', '1-800-858-1922', $footer_page_id );
 $footer_socials     = array(
-	'facebook'  => canadian_homeshield_field( 'footer_facebook_url', '', $footer_page_id ),
-	'instagram' => canadian_homeshield_field( 'footer_instagram_url', '', $footer_page_id ),
-	'linkedin'  => canadian_homeshield_field( 'footer_linkedin_url', '', $footer_page_id ),
+	'facebook'  => canadian_homeshield_field( 'footer_facebook_url', 'https://www.facebook.com/', $footer_page_id ),
+	'instagram' => canadian_homeshield_field( 'footer_instagram_url', 'https://www.instagram.com/', $footer_page_id ),
+	'linkedin'  => canadian_homeshield_field( 'footer_linkedin_url', 'https://www.linkedin.com/', $footer_page_id ),
 );
 $footer_social_icons = array(
 	'facebook'  => 'facebook_icon.png',
@@ -39,7 +39,7 @@ $blog_url = $blog_url ? $blog_url : home_url( '/blog/' );
 			<div class="mt-5 flex items-center gap-2" aria-label="<?php esc_attr_e( 'Social links', 'canadian-homeshield' ); ?>">
 				<?php foreach ( $footer_socials as $network => $url ) : ?>
 					<?php if ( $url ) : ?>
-						<a class="grid h-8 w-8 place-items-center rounded-full border border-hs-line bg-white transition hover:border-hs-navy focus:outline-none focus-visible:ring-2 focus-visible:ring-hs-navy focus-visible:ring-offset-2" href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener noreferrer" aria-label="<?php echo esc_attr( ucfirst( $network ) ); ?>">
+						<a class="grid h-8 w-8 place-items-center rounded-full border border-hs-line bg-white transition hover:border-hs-navy focus:outline-none focus-visible:ring-2 focus-visible:ring-hs-navy focus-visible:ring-offset-2" data-social-link="<?php echo esc_attr( $network ); ?>" href="<?php echo esc_url( $url ); ?>" target="_blank" rel="noopener noreferrer" aria-label="<?php echo esc_attr( ucfirst( $network ) ); ?>">
 							<img class="h-4 w-4 object-contain" src="<?php echo esc_url( get_theme_file_uri( 'assets/icons/' . $footer_social_icons[ $network ] ) ); ?>" alt="" aria-hidden="true">
 						</a>
 					<?php endif; ?>

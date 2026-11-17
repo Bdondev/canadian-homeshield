@@ -4,9 +4,9 @@
     "fields": [
         {"key":"field_canadian_homeshield_footer_description","label":"Footer description","name":"footer_description","type":"textarea","default_value":"","rows":3,"new_lines":"br"},
         {"key":"field_canadian_homeshield_footer_email","label":"Footer email","name":"footer_email","type":"email","default_value":""},
-        {"key":"field_canadian_homeshield_footer_facebook_url","label":"Facebook URL","name":"footer_facebook_url","type":"url","default_value":""},
-        {"key":"field_canadian_homeshield_footer_instagram_url","label":"Instagram URL","name":"footer_instagram_url","type":"url","default_value":""},
-        {"key":"field_canadian_homeshield_footer_linkedin_url","label":"LinkedIn URL","name":"footer_linkedin_url","type":"url","default_value":""}
+        {"key":"field_canadian_homeshield_footer_facebook_url","label":"Facebook URL","name":"footer_facebook_url","type":"url","default_value":"https:\/\/www.facebook.com\/"},
+        {"key":"field_canadian_homeshield_footer_instagram_url","label":"Instagram URL","name":"footer_instagram_url","type":"url","default_value":"https:\/\/www.instagram.com\/"},
+        {"key":"field_canadian_homeshield_footer_linkedin_url","label":"LinkedIn URL","name":"footer_linkedin_url","type":"url","default_value":"https:\/\/www.linkedin.com\/"}
     ],
     "location":[[{"param":"page_type","operator":"==","value":"front_page"}]],
     "menu_order":8,
